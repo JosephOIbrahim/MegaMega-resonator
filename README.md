@@ -37,9 +37,15 @@ MegaMega is an experiment. It lets a model revise its work over several rounds, 
 ```bash
 git clone https://github.com/JosephOIbrahim/MegaMega-resonator.git
 cd MegaMega-resonator
+python -m venv .venv
+source .venv/bin/activate
 pip install -e ".[dev,cloud]"
 python -m resonator.run
 ```
+
+<br>
+
+On Windows, the activate line is `.venv\Scripts\activate`.
 
 <br>
 
@@ -101,7 +107,7 @@ A real run needs an API key and costs money.
 
 <br>
 
-**Check the difficulty first,** so you don't pay for a test that is too easy.
+**Check the difficulty first,** so you don't pay for a test that is too easy. The real run doesn't take the harder setting from the command line yet. To use it, change `constraints_per_slot` in `resonator/config.py`.
 
 **[Follow the run guide](RUN.md)**
 
@@ -121,4 +127,4 @@ A real run needs an API key and costs money.
 
 ### License
 
-No license file yet.
+**There is no license file, so default copyright applies.**
